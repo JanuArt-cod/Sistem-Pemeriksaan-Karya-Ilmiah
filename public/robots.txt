@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin
+Disallow: /laporan
+Disallow: /pengajuan/berhasil
