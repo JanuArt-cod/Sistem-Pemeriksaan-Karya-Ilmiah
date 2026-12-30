@@ -1,6 +1,6 @@
 <x-layouts.admin
     title="Ringkasan"
-    subtitle="Panel pemantauan laporan PKL — SMK Bina Insan Mandiri"
+    subtitle="Panel pemantauan laporan PKL"
 >
     {{-- Status Juknis Aktif --}}
     @if ($activeJuknis['juknis'])

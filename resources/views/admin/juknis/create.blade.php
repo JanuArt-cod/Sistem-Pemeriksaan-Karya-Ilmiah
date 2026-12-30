@@ -90,7 +90,7 @@
                         value="{{ old('title') }}"
                         maxlength="200"
                         required
-                        placeholder="Pedoman Laporan PKL SMK Bina Insan Mandiri"
+                        placeholder="Pedoman Laporan PKL"
                         @error('title') aria-invalid="true" aria-describedby="title-error" @enderror
                         class="mt-1.5 block w-full rounded-lg border px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 {{ $errors->has('title') ? 'border-rose-500 focus:border-rose-600 focus:ring-rose-200' : 'border-slate-300 focus:border-teal-700 focus:ring-teal-200' }}"
                     >

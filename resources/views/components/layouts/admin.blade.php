@@ -144,7 +144,7 @@
     >
         <div class="flex h-16 flex-col justify-center border-b border-slate-800 px-5">
             <p class="text-base font-semibold tracking-tight text-white">SIRAPI</p>
-            <p class="text-xs text-slate-400">SMK Bina Insan Mandiri</p>
+            <p class="text-xs text-slate-400">Sistem Pemeriksaan Laporan PKL</p>
         </div>
 
         <nav class="flex-1 space-y-1 overflow-y-auto px-3 py-4">
@@ -285,7 +285,7 @@
         </main>
 
         <footer class="border-t border-slate-200 bg-white px-4 py-4 text-xs text-slate-500 sm:px-6 lg:px-8">
-            SIRAPI — Sistem Informasi Revisi Laporan PKL &middot; SMK Bina Insan Mandiri
+            SIRAPI — Sistem Informasi Revisi Laporan PKL
         </footer>
     </div>
 

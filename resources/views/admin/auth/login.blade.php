@@ -44,7 +44,7 @@
                 </div>
                 <div>
                     <p class="text-lg font-semibold tracking-tight text-white">SIRAPI</p>
-                    <p class="text-xs text-teal-200/80">SMK Bina Insan Mandiri</p>
+                    <p class="text-xs text-teal-200/80">Sistem Pemeriksaan Laporan PKL</p>
                 </div>
             </div>
 
@@ -173,7 +173,7 @@
                     </div>
                     <div>
                         <p class="text-base font-semibold leading-tight tracking-tight text-white">SIRAPI</p>
-                        <p class="text-xs text-teal-200/80">SMK Bina Insan Mandiri</p>
+                        <p class="text-xs text-teal-200/80">Sistem Pemeriksaan Laporan PKL</p>
                     </div>
                 </div>
                 <span class="inline-flex items-center gap-1.5 rounded-full border border-teal-400/30 bg-teal-500/15 px-2.5 py-1 text-[11px] font-medium text-teal-200 backdrop-blur-md">
